@@ -6,7 +6,7 @@ From requirements and component selection to a working, tested board with firmwa
 
 🏆 Hardware and firmware developer of **SafeRoadMap**, winner of the **Grand Award** and **Gold Award** at the **BITE Awards 2026**.
 
-🎓 M.S. in Electrical & Computer Engineering at Purdue University Northwest (expected 2028) · Diploma in ECE, National Technical University of Athens
+🎓 M.S. in Electrical & Computer Engineering at Purdue University Northwest (expected December 2027) · Diploma in ECE, National Technical University of Athens
 
 📍 Hammond, IN, USA · Open to relocation
 
